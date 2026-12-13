@@ -1,0 +1,35 @@
+app/build.gradle.kts
+  s_99cb813359fdb3::t_dbeee1f70ddefb 17-18
+docs/robots.txt
+  s_99cb813359fdb3::t_eb066aaf79ed74 1-4
+docs/style.css
+  s_99cb813359fdb3::t_8942bced26c9ea 1-138
+docs/assets/favicon.svg
+  s_99cb813359fdb3::t_40b5ad195b89fe 1-5
+app/src/main/java/com/voico/app/MainActivity.kt
+  s_99cb813359fdb3::t_6f57f0c8b79e46 429-452
+  s_99cb813359fdb3::t_6ed4046b889f7b 213-214
+docs/index.html
+  s_99cb813359fdb3::t_afa4b0459dd03e 63
+  s_99cb813359fdb3::t_092d1b84ae9225 82,98-136
+  s_99cb813359fdb3::t_1eaeac81db177d 1-33,35-62,64-81,83-84,86-95,97,137-279
+  s_99cb813359fdb3::t_3295317e9dec94 34,85,96
+docs/sitemap.xml
+  s_99cb813359fdb3::t_4a22f7abc84f0b 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f8781e8999f36d62c1e3c6904ad18544af18da4d",
+  "prompts": {},
+  "sessions": {
+    "s_99cb813359fdb3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8f5ed696ffeA48Hm0sYidixg9",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Jamsjz <gj984233@gmail.com>"
+    }
+  }
+}
