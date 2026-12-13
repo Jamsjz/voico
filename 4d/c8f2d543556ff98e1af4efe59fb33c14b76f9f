@@ -1,0 +1,70 @@
+.gitignore
+  h_f3c6af41efc1eb 1-8
+README.md
+  h_f3c6af41efc1eb 1-93
+app/build.gradle.kts
+  h_f3c6af41efc1eb 1-69
+app/proguard-rules.pro
+  h_f3c6af41efc1eb 1-4
+app/src/main/AndroidManifest.xml
+  h_f3c6af41efc1eb 1-97
+app/src/main/aidl/com/voico/app/IKeyEventCallback.aidl
+  h_f3c6af41efc1eb 1-10
+app/src/main/aidl/com/voico/app/IUserKeyService.aidl
+  h_f3c6af41efc1eb 1-31
+app/src/main/java/com/voico/app/AlarmReceiver.kt
+  h_f3c6af41efc1eb 1-77
+app/src/main/java/com/voico/app/AlarmRingActivity.kt
+  h_f3c6af41efc1eb 1-148
+app/src/main/java/com/voico/app/AlarmScheduler.kt
+  h_f3c6af41efc1eb 1-70
+app/src/main/java/com/voico/app/AlarmStore.kt
+  h_f3c6af41efc1eb 1-59
+app/src/main/java/com/voico/app/AlarmTime.kt
+  h_f3c6af41efc1eb 1-227
+app/src/main/java/com/voico/app/AssistantOverlayActivity.kt
+  h_f3c6af41efc1eb 1-903
+app/src/main/java/com/voico/app/BiometricHelper.kt
+  h_f3c6af41efc1eb 1-48
+app/src/main/java/com/voico/app/BootReceiver.kt
+  h_f3c6af41efc1eb 1-36
+app/src/main/java/com/voico/app/ContactMemory.kt
+  h_f3c6af41efc1eb 1-321
+app/src/main/java/com/voico/app/KeyListenerController.kt
+  h_f3c6af41efc1eb 1-149
+app/src/main/java/com/voico/app/MainActivity.kt
+  h_f3c6af41efc1eb 1-866
+app/src/main/java/com/voico/app/SpeakerRouter.kt
+  h_f3c6af41efc1eb 1-144
+app/src/main/java/com/voico/app/UserKeyService.kt
+  h_f3c6af41efc1eb 1-297
+app/src/main/res/drawable/ic_launcher.xml
+  h_f3c6af41efc1eb 1-17
+app/src/main/res/values/strings.xml
+  h_f3c6af41efc1eb 1-4
+app/src/main/res/values/themes.xml
+  h_f3c6af41efc1eb 1-11
+build.gradle.kts
+  h_f3c6af41efc1eb 1-6
+gradle.properties
+  h_f3c6af41efc1eb 1-5
+gradle/wrapper/gradle-wrapper.properties
+  h_f3c6af41efc1eb 1-7
+gradlew
+  h_f3c6af41efc1eb 1-252
+gradlew.bat
+  h_f3c6af41efc1eb 1-94
+settings.gradle.kts
+  h_f3c6af41efc1eb 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4dc8f2d543556ff98e1af4efe59fb33c14b76f9f",
+  "prompts": {},
+  "humans": {
+    "h_f3c6af41efc1eb": {
+      "author": "Jamsjz <gj984233@gmail.com>"
+    }
+  }
+}
