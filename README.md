@@ -91,3 +91,16 @@ platform `TextToSpeech` engine.
   user just spoke.
 - Contacts are matched by a `DISPLAY_NAME LIKE %name%` query (with a
   token fallback). Nickname/phonetic matching is intentionally out of scope.
+
+## Documentation
+
+- **[Install & setup guide](docs/install-and-setup.md)** — installing and
+  starting Shizuku, finding your button's key name / key ID / event node
+  with `getevent`, and configuring Voico's trigger.
+- **[User guide](docs/user-guide.md)** — tabs, voice commands for calls and
+  alarms (nearest-time rule, am/pm, 24-hour), speaker routing,
+  fingerprint-for-calls, permissions, and troubleshooting.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

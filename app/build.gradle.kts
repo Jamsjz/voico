@@ -15,7 +15,7 @@ android {
         // Bump on any UserService code change: Shizuku restarts the user
         // service process when the version in UserServiceArgs changes.
         versionCode = 4
-        versionName = "1.0"
+        versionName = "0.1.0"
 
         vectorDrawables {
             useSupportLibrary = true
@@ -24,6 +24,9 @@ android {
 
     buildTypes {
         release {
+            // Sideloadable release builds are signed with the debug key so
+            // the published APK can be installed directly (no keystore in CI).
+            signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
