@@ -1,0 +1,28 @@
+README.md
+  s_99cb813359fdb3::t_2db8f064bb5f1c 94,104-106
+  s_99cb813359fdb3::t_cd29326f991f21 95-103
+app/build.gradle.kts
+  s_99cb813359fdb3::t_e0ae0daaf4de3c 18,27-29
+LICENSE
+  s_99cb813359fdb3::t_bf47d9995c0c19 1-21
+docs/user-guide.md
+  s_99cb813359fdb3::t_029e37d9374a92 1-133
+docs/install-and-setup.md
+  s_99cb813359fdb3::t_7909616a23cd37 1-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f29c3cdc3b3d5fbece89da9d0ff347dfb0b90c0f",
+  "prompts": {},
+  "sessions": {
+    "s_99cb813359fdb3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8f5ed696ffeA48Hm0sYidixg9",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Jamsjz <gj984233@gmail.com>"
+    }
+  }
+}
