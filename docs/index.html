@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voico — Offline Voice Calling Assistant for Android | Lock-Screen Voice Commands, No Internet Needed</title>
+<meta name="description" content="Voico is a free, open-source, 100% offline voice calling assistant for Android. Long-press power, say 'call Rohan' — fingerprint-gated calling, voice alarms, no account, no cloud. MIT licensed.">
+<meta name="keywords" content="offline voice assistant android, voice calling assistant, lock screen voice commands, hands-free calling android, voice dialer android, shizuku, fingerprint gated calls, voice alarm android, accessibility voice control, open source android app, no internet voice assistant">
+<meta name="author" content="Jamsjz">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b0b10">
+<link rel="canonical" href="https://jamsjz.github.io/voico/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voico">
+<meta property="og:title" content="Voico — Offline Voice Calling Assistant for Android">
+<meta property="og:description" content="Long-press the power button, say 'call Rohan'. 100% offline voice calling with fingerprint protection and voice alarms. Free & open source (MIT).">
+<meta property="og:url" content="https://jamsjz.github.io/voico/">
+<meta property="og:image" content="https://jamsjz.github.io/voico/assets/screenshot-home.png">
+<meta property="og:image:alt" content="Voico Android app home screen showing the long-press power trigger and fingerprint-for-calls toggle">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Voico — Offline Voice Calling Assistant for Android">
+<meta name="twitter:description" content="Long-press power, say 'call Rohan'. Offline voice calling + alarms, fingerprint-gated. Free & open source.">
+<meta name="twitter:image" content="https://jamsjz.github.io/voico/assets/screenshot-home.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Voico",
+  "alternateName": "Voico Offline Voice Assistant",
+  "url": "https://jamsjz.github.io/voico/",
+  "downloadUrl": "https://github.com/Jamsjz/voico/releases/download/v0.1.1/voico-v0.1.1.apk",
+  "codeRepository": "https://github.com/Jamsjz/voico",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android 9.0+ (API 28+)",
+  "description": "100% offline voice calling assistant for Android. A configurable hardware button (default: long-press power) wakes the lock screen and starts on-device speech recognition. Place calls by voice with optional fingerprint authentication, set alarms by voice, no account and no internet required.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "license": "https://opensource.org/licenses/MIT",
+  "author": { "@type": "Person", "name": "Jamsjz", "url": "https://github.com/Jamsjz" },
+  "featureList": [
+    "Offline voice calling from the lock screen",
+    "Long-press power button trigger via Shizuku getevent",
+    "Fingerprint authentication required for calls (alarms exempt)",
+    "Voice alarms with nearest-occurrence, am/pm and 24-hour parsing",
+    "Speaker routing per call: on speaker / on mobile voice directives",
+    "Persistent spoken-name to number contact memory"
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="logo" href="./" aria-label="Voico home">
+      <span class="logo-mark" aria-hidden="true"></span> Voico
+    </a>
+    <div class="nav-links">
+      <a href="#why">Why switch</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#commands">Voice commands</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-star" href="https://github.com/Jamsjz/voico" target="_blank" rel="noopener">&#9733; Star on GitHub</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <p class="eyebrow">Free &middot; Open source (MIT) &middot; 100% offline &middot; Android 9+</p>
+    <h1>The offline voice assistant that lives in your power button.</h1>
+    <p class="lede">
+      Long-press the power button, say <strong>&ldquo;call Rohan&rdquo;</strong> — Voico wakes the lock
+      screen, listens entirely on-device (no cloud, no account, no internet), checks your
+      fingerprint, and places the call. It sets voice alarms too.
+      No chat window. No AI conversation. Just basic calling, made basic again.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href="https://github.com/Jamsjz/voico/releases/download/v0.1.1/voico-v0.1.1.apk">Download Voico 0.1.1 (APK)</a>
+      <a class="btn btn-ghost btn-lg" href="https://github.com/Jamsjz/voico" target="_blank" rel="noopener">&#9733; Star this project</a>
+    </div>
+    <p class="cta-note">18 MB &middot; signed &middot; sideload in under a minute &middot; needs the free
+      <a href="https://shizuku.rikka.app" target="_blank" rel="noopener">Shizuku</a> app &mdash;
+      <a href="https://github.com/Jamsjz/voico/blob/main/docs/install-and-setup.md" target="_blank" rel="noopener">step-by-step setup guide</a></p>
+
+    <figure class="hero-shots">
+      <img src="assets/screenshot-home.png" width="270" height="600" alt="Voico home screen: Shizuku status, long-press power trigger listener toggle, and require-fingerprint-to-call toggle" loading="eager">
+      <img src="assets/screenshot-overlay.png" width="270" height="600" alt="Voico lock-screen overlay listening for a voice command with on-device speech recognition" loading="lazy">
+      <img src="assets/screenshot-settings.png" width="270" height="600" alt="Voico quick settings: input device path, trigger key presets including KEY_POWER and KEY_ASSISTANT, and click duration" loading="lazy">
+      <figcaption>Real screenshots from an Infinix X6895B running Voico.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ WHY / NARRATIVE ============ -->
+  <section id="why" class="section wrap">
+    <h2>Ditch the five-step assistant. Calling Rohan should take one breath.</h2>
+    <p class="section-sub">
+      You don&rsquo;t need a conversation with an AI to call someone. You need
+      <strong>that person called</strong>. Yet the default path on modern phones forces
+      internet assistants &mdash; Gemini and friends &mdash; into your face for the most
+      basic job on the device, and even with them it rarely beats just dialling yourself:
+    </p>
+    <div class="grid two">
+      <article class="card">
+        <h3>The old ways both cost you five seconds</h3>
+        <p><strong>By hand:</strong> unlock the phone &rarr; open the dialler &rarr; search
+        &ldquo;Rohan&rdquo; &rarr; pick the right Rohan &rarr; tap call. Eyes on screen, both
+        hands busy, about five seconds &mdash; every single time.</p>
+        <p><strong>Through Gemini-style assistants:</strong> wake it, hope it hears you over
+        the noise, wait for the cloud round-trip, untangle cards and confirmations &mdash;
+        also about five seconds on a good day. All while needing internet, a Google
+        account, and sending your voice to a server &mdash; for a task your phone book
+        already knows the answer to.</p>
+        <p>These assistants are built to chat, answer questions, and keep you inside an
+        ecosystem. Basic calling is an afterthought they keep pushing on you.</p>
+      </article>
+      <article class="card">
+        <h3>Voico: hold, say, done</h3>
+        <p><strong>1.</strong> Hold the power button (your finger is already on the
+        fingerprint sensor). <strong>2.</strong> Say <em>&ldquo;call Rohan&rdquo;</em> as
+        soon as it starts listening &mdash; instantly, even locked. <strong>3.</strong>
+        That&rsquo;s it. There is no step three: Rohan is already ringing.</p>
+        <p>No unlock. No dialler spelunking. No chat window, no &ldquo;as an AI&rdquo;
+        preamble, no account, no internet, no data leaving your phone. About two seconds,
+        eyes-free, one hand &mdash; and it works in airplane mode, in a basement, on a
+        flaky network, anywhere.</p>
+        <p>Voico does the boring, essential 10% of &ldquo;assistant&rdquo; &mdash; call this
+        person, alarm at that time &mdash; and politely leaves the other 90% alone.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section id="features" class="section wrap">
+    <h2>Why people switch to Voico</h2>
+    <p class="section-sub">Stock assistants need the internet, an account, and your unlocked phone &mdash; and they phone home with everything you say. Voico puts the useful 10% (call someone, set an alarm) behind one button press, offline.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Works fully offline</h3>
+        <p>On-device speech recognition (`EXTRA_PREFER_OFFLINE`) routes to the phone&rsquo;s built-in language pack. Airplane mode welcome.</p>
+      </article>
+      <article class="card">
+        <h3>Trigger is your hardware button</h3>
+        <p>Default: long-press power (fires while you hold it). Or map any key — assistant, volume, camera — via Shizuku&rsquo;s `getevent`. Your key, your device node, your timing.</p>
+      </article>
+      <article class="card">
+        <h3>Fingerprint-gated calls</h3>
+        <p>Listening starts instantly, authentication runs in parallel. A recognised call dials only after your fingerprint succeeds. Alarms never need it.</p>
+      </article>
+      <article class="card">
+        <h3>It remembers who &ldquo;Rohan&rdquo; is</h3>
+        <p>First call asks (tap or voice: &ldquo;second&rdquo;, &ldquo;mobile&rdquo;); after that, the spoken name calls that number instantly, stored locally — no cloud contacts sync.</p>
+      </article>
+      <article class="card">
+        <h3>Speaker routing by voice</h3>
+        <p>&ldquo;Call Rohan on speaker&rdquo; goes loudspeaker; &ldquo;…on mobile&rdquo; stays in your ear — per call, or set &ldquo;always on speaker&rdquo; once.</p>
+      </article>
+      <article class="card">
+        <h3>Alarms by voice, sized right</h3>
+        <p>&ldquo;Set an alarm for 8:30&rdquo; picks the nearest morning/evening occurrence; &ldquo;8:30 pm&rdquo; pins it; &ldquo;17:30&rdquo; is accepted as-is. Manage and cancel in the Alarms tab; survives reboots.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ HOW ============ -->
+  <section id="how" class="section wrap">
+    <h2>Set up in three steps</h2>
+    <ol class="steps">
+      <li>
+        <h3>1. Install Shizuku and start its server</h3>
+        <p>Free from <a href="https://shizuku.rikka.app" target="_blank" rel="noopener">shizuku.rikka.app</a>. Start it via wireless debugging (Android 11+) or one adb command. Full walkthrough in the
+        <a href="https://github.com/Jamsjz/voico/blob/main/docs/install-and-setup.md" target="_blank" rel="noopener">setup guide</a>.</p>
+      </li>
+      <li>
+        <h3>2. Find your button&rsquo;s key &amp; event node</h3>
+        <p><code>adb shell getevent -pl</code> lists every button, its key name/ID (e.g. <code>KEY_POWER</code> <code>0074</code>), and its device node (<code>/dev/input/event1</code>). Press the button under <code>getevent -l</code> to confirm.</p>
+      </li>
+      <li>
+        <h3>3. Install Voico, grant permissions, pick your trigger</h3>
+        <p>Request Shizuku permission, grant Contacts / Call / Microphone, choose your key (presets or custom), pick long-press or quick-click, tap <strong>Save settings</strong>. Lock the phone and try it.</p>
+      </li>
+    </ol>
+    <div class="code-block">
+      <pre><code>adb shell getevent -pl            # find key name, ID and event node
+adb shell getevent -l /dev/input/event1   # press the button to confirm</code></pre>
+    </div>
+  </section>
+
+  <!-- ============ COMMANDS ============ -->
+  <section id="commands" class="section wrap">
+    <h2>Things to say</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Calls</h3>
+        <ul class="cmd-list">
+          <li><code>&ldquo;Call Rohan&rdquo;</code> &mdash; call the saved Rohan</li>
+          <li><code>&ldquo;Please call Mum&rdquo;</code> &mdash; filler words ignored</li>
+          <li><code>&ldquo;Call Rohan on speaker&rdquo;</code> &mdash; loudspeaker this once</li>
+          <li><code>&ldquo;Call Rohan on mobile&rdquo;</code> &mdash; earpiece, even if always-speaker is on</li>
+          <li><code>&ldquo;Second&rdquo;</code> / <code>&ldquo;Mobile&rdquo;</code> &mdash; disambiguate duplicates by voice (or tap)</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Alarms</h3>
+        <ul class="cmd-list">
+          <li><code>&ldquo;Set an alarm for 5:30&rdquo;</code></li>
+          <li><code>&ldquo;Alarm for 12:25&rdquo;</code></li>
+          <li><code>&ldquo;Wake me at eight thirty&rdquo;</code></li>
+          <li><code>&ldquo;Set an alarm for 17:30&rdquo;</code> &mdash; 24-hour accepted</li>
+          <li><code>&ldquo;Set an alarm for 8:30 pm&rdquo;</code> &mdash; evening pinned</li>
+        </ul>
+      </article>
+    </div>
+    <p class="section-sub">The full reference &mdash; including how &ldquo;8:30&rdquo; resolves to morning vs evening depending on the time of day &mdash; is in the
+      <a href="https://github.com/Jamsjz/voico/blob/main/docs/user-guide.md" target="_blank" rel="noopener">user guide</a>.</p>
+  </section>
+
+  <!-- ============ STAR CTA ============ -->
+  <section class="section wrap">
+    <div class="star-banner">
+      <h2>Voico is built in the open &mdash; help it grow</h2>
+      <p>Every star tells other Android users this exists. Issues, pull requests, and translations are all welcome; it takes two minutes to help someone find the app.</p>
+      <div class="cta-row">
+        <a class="btn btn-star btn-lg" href="https://github.com/Jamsjz/voico" target="_blank" rel="noopener">&#9733; Star Voico on GitHub</a>
+        <a class="btn btn-ghost btn-lg" href="https://github.com/Jamsjz/voico/blob/main/docs/install-and-setup.md" target="_blank" rel="noopener">Read the setup guide</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="section wrap">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>Does Voico really work without internet?</summary>
+      <p>Yes. Speech recognition is requested with `EXTRA_PREFER_OFFLINE`, which uses the on-device recognizer (Google&rsquo;s on-device speech pack / SODA on most phones, or FUTO Voice Input). Calls use your normal phone network, and alarms are local. No account, no server, no analytics.</p>
+    </details>
+    <details>
+      <summary>What is Shizuku, and is it safe?</summary>
+      <p><a href="https://shizuku.rikka.app" target="_blank" rel="noopener">Shizuku</a> is a long-standing open-source tool that lets apps use system APIs normally limited to adb/root. Voico uses it only to read hardware button events. You grant Voico a Shizuku permission you can revoke any time, and the server stops at reboot until restarted.</p>
+    </details>
+    <details>
+      <summary>Which phones and Android versions are supported?</summary>
+      <p>Android 9 (API 28) and newer, any phone where Shizuku can run. The long-press-power-plus-fingerprint flow is designed for phones with a side power-button fingerprint sensor (tested on Infinix X6895B), but any hardware key visible via `getevent` can be the trigger.</p>
+    </details>
+    <details>
+      <summary>Why fingerprint only for calls?</summary>
+      <p>Anyone holding your phone could otherwise run up calls. With the toggle on, a recognised call waits for your fingerprint; alarms &mdash; harmless to trigger &mdash; never block on authentication. No fingerprint available/enrolled? The gate simply doesn&rsquo;t engage.</p>
+    </details>
+    <details>
+      <summary>How does &ldquo;8:30&rdquo; know morning from evening?</summary>
+      <p>Without am/pm, Voico picks the nearest future occurrence: at 7 AM &ldquo;8:30&rdquo; is today 8:30 AM; at 1 PM it is tonight 8:30 PM. Say am/pm to pin it, or use 24-hour time like 17:30.</p>
+    </details>
+    <details>
+      <summary>Is Voico free? Can I contribute?</summary>
+      <p>Free and MIT-licensed. <a href="https://github.com/Jamsjz/voico" target="_blank" rel="noopener">Stars</a>, issues, and pull requests on GitHub are the whole business model &mdash; device testing reports are especially valuable.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Voico</strong> &mdash; offline voice calling &amp; alarms for Android. MIT licensed.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Jamsjz/voico" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/Jamsjz/voico/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://github.com/Jamsjz/voico/blob/main/docs/user-guide.md" target="_blank" rel="noopener">User guide</a>
+      <a href="https://github.com/Jamsjz/voico" target="_blank" rel="noopener">&#9733; Star this project</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

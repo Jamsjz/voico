@@ -14,8 +14,8 @@ android {
         targetSdk = 35
         // Bump on any UserService code change: Shizuku restarts the user
         // service process when the version in UserServiceArgs changes.
-        versionCode = 4
-        versionName = "0.1.0"
+        versionCode = 5
+        versionName = "0.1.1"
 
         vectorDrawables {
             useSupportLibrary = true

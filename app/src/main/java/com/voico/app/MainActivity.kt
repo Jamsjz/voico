@@ -210,6 +210,8 @@ class MainActivity : ComponentActivity() {
 
 // ---------------------------------------------------------------------- UI
 
+const val GITHUB_REPO_URL = "https://github.com/Jamsjz/voico"
+
 private data class TabDef(val label: String, val glyph: String)
 
 private val TABS = listOf(
@@ -422,6 +424,30 @@ private fun MainScreen(
                         }
                         Spacer(Modifier.height(8.dp))
                         TextButton(onClick = { tab = 1 }) { Text("Manage alarms") }
+                    }
+                }
+
+                // Support / star card
+                Card(modifier = Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(16.dp)) {
+                        Text("Enjoying Voico?", fontWeight = FontWeight.Bold, fontSize = 18.sp)
+                        Spacer(Modifier.height(6.dp))
+                        Text(
+                            "Voico is free and open source. Starring the project on GitHub " +
+                                "helps other Android users discover it.",
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                        Spacer(Modifier.height(10.dp))
+                        Button(
+                            onClick = {
+                                try {
+                                    context.startActivity(
+                                        Intent(Intent.ACTION_VIEW, Uri.parse(GITHUB_REPO_URL))
+                                    )
+                                } catch (_: Exception) {
+                                }
+                            }
+                        ) { Text("★ Star this project on GitHub") }
                     }
                 }
             }
