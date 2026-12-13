@@ -1,0 +1,19 @@
+.github/workflows/pages.yml
+  s_99cb813359fdb3::t_e541108581e5fd 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f7912068faf7e6c24c8dc355c34c6cd963da8a9d",
+  "prompts": {},
+  "sessions": {
+    "s_99cb813359fdb3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8f5ed696ffeA48Hm0sYidixg9",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Jamsjz <gj984233@gmail.com>"
+    }
+  }
+}
